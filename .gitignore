@@ -1,0 +1,95 @@
+# ===================== 作業系統 =====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===================== IDE / 編輯器 =====================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+.history/
+
+# ===================== 本地文檔 / 設計稿 =====================
+docs/
+*.local.md
+
+# ===================== 環境變數 / 密鑰（嚴禁上傳）=====================
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.keystore
+*.jks
+*.mobileprovision
+
+# ===================== Python / FastAPI =====================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+dist/
+instance/
+*.sqlite3
+*.db
+
+# ===================== Flutter / Dart =====================
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+**/doc/api/
+
+# ===================== Android / iOS / macOS =====================
+**/.gradle/
+**/.cxx/
+**/local.properties
+**/key.properties
+**/Pods/
+**/.symlinks/
+**/DerivedData/
+**/xcuserdata/
+**/Flutter/ephemeral/
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+**/GeneratedPluginRegistrant.*
+*.apk
+*.aab
+*.ipa
+
+# ===================== 日誌 / 緩存 / 臨時文件 =====================
+*.log
+*.tmp
+*.temp
+*.bak
+.cache/
+.thumbnails/
